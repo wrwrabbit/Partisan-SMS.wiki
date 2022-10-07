@@ -1,1 +1,1 @@
-Welcome to the Partisan-SMS wiki!
+**[Функционал приложения](https://github.com/wrwrabbit/Partisan-SMS/wiki/Функционал-приложения)**  
